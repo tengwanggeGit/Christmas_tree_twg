@@ -3,6 +3,8 @@
 
 **免责声明**：本项目采用 [CC BY-NC 4.0](LICENSE) 非商业协议，严禁任何形式的商用或二次倒卖。
 根据协议，本项目保留原作者署名 `lemqq1865-ui` 及原仓库链接：'https://github.com/lemqq1865-ui/christmas-tree-3d' ，并进行了部分二次修改。
+## 直接打开：  
+ 'https://github.com/tengwanggeGit/Christmas_tree_twg'
 ## 使用方法：   
 用任意现代桌面浏览器（Chrome / Edge / Safari / Firefox）打开即可观看，断网也能运行。
 交互操作：单击页面手动切换形态（圣诞树 → 圣诞帽 → 文字 → 圣诞树……），拖拽旋转视角，滚轮缩放。
