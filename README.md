@@ -2,7 +2,7 @@
 金色粒子汇聚流转，圣诞树缓缓变换，圣诞帽旋转起舞，最后凝成文字祝福
 
 **免责声明**：本项目采用 [CC BY-NC 4.0](LICENSE) 非商业协议，严禁任何形式的商用或二次倒卖。
-根据协议，本项目保留原作者署名 `lemqq1865-ui` 及原仓库链接：'https://github.com/lemqq1865-ui/christmas-tree-3d'，并进行了部分二次修改。
+根据协议，本项目保留原作者署名 `lemqq1865-ui` 及原仓库链接：'https://github.com/lemqq1865-ui/christmas-tree-3d' ，并进行了部分二次修改。
 ## 使用方法：   
 用任意现代桌面浏览器（Chrome / Edge / Safari / Firefox）打开即可观看，断网也能运行。
 交互操作：单击页面手动切换形态（圣诞树 → 圣诞帽 → 文字 → 圣诞树……），拖拽旋转视角，滚轮缩放。
@@ -33,11 +33,9 @@ URL 参数定制：在浏览器地址栏末尾加上 ?to=名字，文字场景�
 * **自转与面向相机**：帽子绕自身竖轴匀速自转（约 12.6 秒一圈），整体再乘一个面向相机矩阵，始终正面展示。
 * **逐形态标定亮度**：粒子是加法混合，形态越密越容易过曝，因此按形态分别标定单粒子透明度、尺寸与亮度系数，保证红白帽子、金色文字与圣诞树三种观感都不糊。
 * **文字点云**：用 Canvas 把文字画到位图，再按 alpha 通道采样成粒子，按字高 / 字宽自动限定字号与折行，支持中文与多行排版。
-* 
 ## 版权与使用协议
 根据原项目协议，本项目基于 `lemqq1865-ui`christmas-tree-3d项目进行二次修改，遵从原项目要求保留原作者署名。
 - 本项目源码与打包产物采用 [CC BY-NC 4.0](LICENSE) 许可协议：
-  - **允许**：个人学习、非商业用途的免费分享与二次修改（需保留原作者署名 `lemqq1865-ui` 仓库链接'https://github.com/lemqq1865-ui/christmas-tree-3d'
-  - 以及本作者署名 `tengwanggeGit ` 仓库链接 'https://github.com/tengwanggeGit/Christmas_tree_twg'）。
+  - **允许**：个人学习、非商业用途的免费分享与二次修改（需保留原作者署名 `lemqq1865-ui` 仓库链接'https://github.com/lemqq1865-ui/christmas-tree-3d' 以及本作者署名 `tengwanggeGit ` 仓库链接 'https://github.com/tengwanggeGit/Christmas_tree_twg' ）。
   - **禁止**：任何形式的商业用途、有偿转卖、付费打包分发或商业引流变现；如需商业授权请联系作者。
 - 内置的第三方库 `three`（v0.160.0）遵循 MIT License。
