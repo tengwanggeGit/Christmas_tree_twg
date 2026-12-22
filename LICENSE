@@ -1,0 +1,40 @@
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+Copyright (c) 2026 lemqq1865-ui and tengwanggeGit
+
+本项目采用「知识共享 署名-非商业性使用 4.0 国际许可协议」（CC BY-NC 4.0）授权。
+This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License.
+
+完整法律文本 / Canonical Legal Code:
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+---
+
+中文摘要（非正式译文，法律效力以英文原版为准）：
+
+您可以：
+- 自由分享：以任何媒介或格式复制、分发本作品（仅限免费途径）。
+- 自由演绎：修改、改编或基于本作品进行二次创作（仅限非商业用途）。
+
+您必须遵守以下条件：
+1. 署名（Attribution）：必须保留原作者署名 `lemqq1865-ui` 及原仓库链接,以及本项目作者”tengwanggeGit“及项目链接。
+   https://github.com/lemqq1865-ui/christmas-tree-3d
+   https://github.com/tengwanggeGit/Christmas_tree_twg
+2. 非商业性使用（NonCommercial）：严禁将本作品（含打包后的 HTML 文件及源码）用于任何商业目的，包括但不限于在任何电商平台、社交平台、网盘群或付费资源站进行有偿倒卖、付费打包分发、引流变现或商业外包交付。如需商业授权，须事先获得作者书面许可。
+
+---
+
+English Summary:
+
+You are free to:
+- Share: copy and redistribute the material in any medium or format for non-commercial purposes only.
+- Adapt: remix, transform, and build upon the material for non-commercial purposes only.
+
+Under the following terms:
+1. Attribution: You must give appropriate credit (`lemqq1865-ui` and https://github.com/lemqq1865-ui/christmas-tree-3d),('tengwanggeGit' and https://github.com/tengwanggeGit/Christmas_tree_twg), provide a link to the license, and indicate if changes were made.
+2. NonCommercial: You may not use the material for commercial purposes, including paid resale, paid bundling, or paid distribution on any platform, without prior written permission from the author.
+
+---
+
+Third-Party Notice:
+The bundled `three` library (v0.160.0) and its official addons are licensed under the MIT License (Copyright © 2010-2024 three.js authors).
